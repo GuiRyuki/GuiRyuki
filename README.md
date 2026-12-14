@@ -10,71 +10,17 @@
   <code>Disponível para estágio</code>
 </p>
 
-## `$ whoami`
+# Guilherme Ryuki Kawahira
 
-Sou estudante do **2º semestre de Análise e Desenvolvimento de Sistemas na FECAP**. Estou construindo minha base em desenvolvimento de software por meio de projetos acadêmicos e prática constante.
+Estudo Análise e Desenvolvimento de Sistemas na FECAP e busco meu primeiro estágio em TI. Na faculdade, uso C# e SQL em projetos acadêmicos. Tenho interesse em inteligência artificial, automação de processos e cibersegurança.
 
-Meu foco atual é compreender bem os fundamentos de **C#, .NET e bancos de dados**, evoluindo com honestidade: ainda estou no início da carreira, mas gosto de transformar o que aprendo em projetos que possam ser vistos, testados e melhorados.
+## Projetos
 
-```yaml
-perfil:
-  nome: Guilherme Ryuki Kawahira
-  objetivo: estágio em tecnologia
-  interesses:
-    - desenvolvimento de software
-    - aplicações desktop
-    - banco de dados
-    - desenvolvimento web
-  modo_atual: aprender → praticar → documentar → evoluir
-```
+- **[FecapStudy](https://github.com/GuiRyuki/MiniProjeto-POO)** — Plataforma de apoio ao estudo em C#. Usei diferentes tipos de sessão, como leitura, exercícios e Pomodoro, para praticar herança e polimorfismo. O repositório inclui uma demonstração no console e uma interface Windows Forms integrada à API fornecida na oficina.
+- **[Messier](https://github.com/GuiRyuki/PrototipoMessier)** — Protótipo desktop para escolas consultarem jogos educacionais conforme o pacote contratado. Pratiquei navegação entre formulários e programação orientada a eventos. O catálogo e os relatórios usam dados simulados.
 
-## `$ ls ./toolbox`
+## Formação e estudos
 
-**Conhecimento prático básico**
+Recebi o Certificado de Mérito Acadêmico da FECAP pelo desempenho no primeiro semestre. Atualmente curso o bootcamp Santander Cibersegurança na DIO. Entre os cursos que já concluí estão [Introdução ao Sistema Operacional Linux](https://dio.me/certificate/W7NKJODX) e [Introdução à Engenharia de Prompts](https://dio.me/certificate/GCFTQ3VM).
 
-![C#](https://img.shields.io/badge/C%23-111827?style=for-the-badge&logo=csharp&logoColor=A78BFA)
-![.NET](https://img.shields.io/badge/.NET-111827?style=for-the-badge&logo=dotnet&logoColor=38BDF8)
-![SQLite](https://img.shields.io/badge/SQLite-111827?style=for-the-badge&logo=sqlite&logoColor=38BDF8)
-![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F97316)
-![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-111827?style=for-the-badge&logo=visualstudio&logoColor=A78BFA)
-
-**Em aprendizado**
-
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=FACC15)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=FACC15)
-![HTML5](https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=F97316)
-![CSS3](https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=38BDF8)
-![SQL Server](https://img.shields.io/badge/SQL_Server-111827?style=flat-square&logo=microsoftsqlserver&logoColor=FB7185)
-
-## `$ git log --featured`
-
-### `commit 01` · [Messier — Protótipo Desktop](https://github.com/GuiRyuki/PrototipoMessier)
-
-> Aplicação acadêmica para gestão e acesso de escolas a jogos educacionais.
-
-```text
-stack       C# · .NET 8 · Windows Forms
-features    login por perfil · catálogo · pacotes · relatórios
-aprendizado interfaces desktop · eventos · navegação entre telas
-status      protótipo acadêmico em evolução
-```
-
-## `$ cat learning.log`
-
-- `[em andamento]` **CS50's Web Programming with Python and JavaScript — Harvard**
-- `[concluído]` **Pacote Office — Fundação Bradesco**
-- `[concluído]` **Pensamento Computacional — Fundação Bradesco**
-- `[agora]` aprofundando C#, .NET, CRUD, SQL e integração com bancos de dados
-
-## `$ ./connect.sh`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/Explorar_meus_repositórios-070D1D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GuiRyuki)
-
-```text
-> Sempre aprendendo. Um commit de cada vez.
-```
-
-</div>
+[Meu perfil no LinkedIn](https://www.linkedin.com/in/guiryuki/)
